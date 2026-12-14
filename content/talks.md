@@ -7,6 +7,7 @@ draft: false
 
 Here's a collection of talks I've given at conferences, meetups etc.
 
+- [Don't Crash the BEAM: Safe Interop with Ports and C Nodes](https://codebeameurope.com/talks/dont-crash-the-beam-safe-interop-with-ports-and-c-nodes/) (video coming soon)
 - [TigerBeetlex for Zig developers](https://luma.com/fbt5g0kx?tk=BpsjQZ) (video not available)
 - [Beyond your first NIF](https://www.youtube.com/watch?v=1uKTclEF5oQ)
 - [TigerBeetlex: an Elixir and Zig love story](https://www.youtube.com/watch?v=iF97whmfCLg)
